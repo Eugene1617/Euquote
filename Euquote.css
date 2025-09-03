@@ -1,0 +1,117 @@
+h1{
+    transform: translate(240%);
+    width: fit-content;
+    color:red;
+    box-shadow: 7px 3px gold;
+}
+div>p{
+    font-family: courier;
+    font-size: 20px;
+}
+.p{
+    height: 50%;
+    width:400px;
+    border: 12px double red;
+    border-radius: 12px;
+    transform: translate(100%);
+    background: grey;
+}
+button{
+  display: inline;
+    opacity: 0.6;
+    border-radius: 8px;
+    border: double red;
+    margin: 1;
+    background: gold;
+    width:100px;
+    height:40px;
+}
+button:hover{
+    opacity: 1;
+    transform: translate(-5px,-5px) scale(1.05);
+}
+.pp{
+    font-family:courier;
+    text-transform: capitalize;
+    display:flex;
+    margin:3px;
+    width:400px;
+    color: gold;
+}
+.an{
+    animation: eu 2s infinite;
+}
+.an1{
+    animation: eu 2s infinite;
+    animation-delay: 2s;
+}
+.an2{
+    animation: eu 2s infinite;
+    animation-delay: 4s;
+}
+.an3{
+    animation: eu 2s infinite;
+    animation-delay: 6s;
+}
+.an4{
+    animation: eu 2s infinite;
+    animation-delay: 8s;
+}
+.an5{
+    animation: eu 2s infinite;
+    animation-delay: 10s;
+}
+.an6{
+    animation: eu 2s infinite;
+    animation-delay: 12s;
+}
+.an7{
+    animation: eu 2s infinite;
+    animation-delay: 14s;
+}
+.an8{
+    animation: eu 2s infinite;
+    animation-delay: 16s;
+}
+.an9{
+    animation: eu 2s  infinite;
+    animation-delay: 18s;
+}
+.an10{
+    animation: eu 2s infinite;
+    animation-delay:20s;
+}
+
+.an11{
+    animation: eu 2s infinite;
+    animation-delay: 22s;
+}
+@keyframes  eu{
+    100%{
+        transform: scale(1.04);
+        opacity: 1;
+    }
+}
+body{
+    height:fit-content;
+    background:yellowgreen;
+}
+@media screen and (max-width:850px){
+    h1{
+        transform: translate(0%);}    
+    .p{
+    transform: translate(0%);
+}}
+@media screen and (max-width:500px){
+.p{
+    height:auto;
+    width:auto;
+    border:8px double green;
+    border-radius:8px;
+    background: grey;
+
+}
+.pp{ 
+    width:auto;
+   text-align: justify;
+}}
